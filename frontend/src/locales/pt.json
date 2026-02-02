@@ -1,0 +1,29 @@
+{
+    "nav": {
+        "dashboard": "Painel",
+        "models": "Modelos",
+        "agents": "Agentes",
+        "runs": "Execuções",
+        "leaderboard": "Leaderboard",
+        "settings": "Configurações"
+    },
+    "dashboard": {
+        "title": "Plataforma de Benchmark de Agentes",
+        "quick_stats": "Estatísticas Rápidas",
+        "recent_runs": "Execuções Recentes",
+        "models_count": "{count} Modelos",
+        "agents_count": "{count} Agentes",
+        "runs_count": "{count} Execuções",
+        "avg_pass_rate": "{rate}% Taxa Média"
+    },
+    "common": {
+        "create": "Criar",
+        "save": "Salvar",
+        "cancel": "Cancelar",
+        "loading": "Carregando...",
+        "error": "Erro",
+        "success": "Sucesso",
+        "search": "Buscar",
+        "test_connection": "Testar Conexão"
+    }
+}

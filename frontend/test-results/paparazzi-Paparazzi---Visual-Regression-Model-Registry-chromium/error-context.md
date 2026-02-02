@@ -1,0 +1,79 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - img [ref=e9]
+          - generic [ref=e11]: AgentBench
+        - navigation [ref=e12]:
+          - link "Dashboard" [ref=e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=e14]
+            - text: Dashboard
+          - link "Models" [ref=e19] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e20]
+            - text: Models
+          - link "Agents" [ref=e24] [cursor=pointer]:
+            - /url: /agents
+            - img [ref=e25]
+            - text: Agents
+          - link "Runs" [ref=e28] [cursor=pointer]:
+            - /url: /runs
+            - img [ref=e29]
+            - text: Runs
+          - link "Leaderboard" [ref=e31] [cursor=pointer]:
+            - /url: /leaderboard
+            - img [ref=e32]
+            - text: Leaderboard
+          - link "Settings" [ref=e35] [cursor=pointer]:
+            - /url: /settings
+            - img [ref=e36]
+            - text: Settings
+        - generic [ref=e39]:
+          - button "en" [ref=e40]
+          - button [ref=e41]:
+            - img [ref=e42]
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - heading "Model Registry" [level=1] [ref=e54]
+            - paragraph [ref=e55]: Manage LLM configurations and provider credentials.
+          - button "Add New Model" [ref=e56]:
+            - img [ref=e57]
+            - text: Add New Model
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - img [ref=e60]
+            - textbox "Search models..." [ref=e63]
+          - generic [ref=e64]:
+            - button [ref=e65]:
+              - img [ref=e66]
+            - button [ref=e68]:
+              - img [ref=e69]
+        - generic [ref=e74]:
+          - img [ref=e76]
+          - generic [ref=e80]:
+            - heading "No models found" [level=3] [ref=e81]
+            - paragraph [ref=e82]: Register your first LLM provider to get started.
+          - button "Connect Model" [ref=e83]
+    - contentinfo [ref=e84]:
+      - paragraph [ref=e85]: © 2026 Agent Benchmark Platform. Made with ✨
+  - generic [ref=e88]:
+    - button "Menu" [ref=e89]:
+      - img [ref=e91]
+      - generic: Menu
+    - button "Inspect" [ref=e95]:
+      - img [ref=e97]
+      - generic: Inspect
+    - button "Audit" [ref=e99]:
+      - img [ref=e101]
+      - generic: Audit
+    - button "Settings" [ref=e104]:
+      - img [ref=e106]
+      - generic: Settings
+```

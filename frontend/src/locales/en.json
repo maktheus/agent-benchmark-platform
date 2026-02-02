@@ -1,0 +1,29 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "models": "Models",
+        "agents": "Agents",
+        "runs": "Runs",
+        "leaderboard": "Leaderboard",
+        "settings": "Settings"
+    },
+    "dashboard": {
+        "title": "Agent Benchmark Platform",
+        "quick_stats": "Quick Stats",
+        "recent_runs": "Recent Runs",
+        "models_count": "{count} Models",
+        "agents_count": "{count} Agents",
+        "runs_count": "{count} Runs",
+        "avg_pass_rate": "{rate}% Avg Pass Rate"
+    },
+    "common": {
+        "create": "Create",
+        "save": "Save",
+        "cancel": "Cancel",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "search": "Search",
+        "test_connection": "Test Connection"
+    }
+}

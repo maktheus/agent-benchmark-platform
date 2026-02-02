@@ -1,0 +1,79 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - img [ref=e9]
+          - generic [ref=e11]: AgentBench
+        - navigation [ref=e12]:
+          - link "Dashboard" [ref=e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=e14]
+            - text: Dashboard
+          - link "Models" [ref=e19] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e20]
+            - text: Models
+          - link "Agents" [ref=e24] [cursor=pointer]:
+            - /url: /agents
+            - img [ref=e25]
+            - text: Agents
+          - link "Runs" [ref=e28] [cursor=pointer]:
+            - /url: /runs
+            - img [ref=e29]
+            - text: Runs
+          - link "Leaderboard" [ref=e31] [cursor=pointer]:
+            - /url: /leaderboard
+            - img [ref=e32]
+            - text: Leaderboard
+          - link "Settings" [ref=e35] [cursor=pointer]:
+            - /url: /settings
+            - img [ref=e36]
+            - text: Settings
+        - generic [ref=e39]:
+          - button "en" [ref=e40]
+          - button [ref=e41]:
+            - img [ref=e42]
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - heading "Agent Workspace" [level=1] [ref=e54]
+            - paragraph [ref=e55]: Design, configure and manage your autonomous agents.
+          - button "Build New Agent" [ref=e56]:
+            - img [ref=e57]
+            - text: Build New Agent
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - img [ref=e60]
+            - textbox "Search agents..." [ref=e63]
+          - generic [ref=e64]:
+            - button [ref=e65]:
+              - img [ref=e66]
+            - button [ref=e68]:
+              - img [ref=e69]
+        - generic [ref=e74]:
+          - img [ref=e76]
+          - generic [ref=e79]:
+            - heading "No agents found" [level=3] [ref=e80]
+            - paragraph [ref=e81]: Create your first agent to start benchmarking.
+          - button "Create Agent" [ref=e82]
+    - contentinfo [ref=e83]:
+      - paragraph [ref=e84]: © 2026 Agent Benchmark Platform. Made with ✨
+  - generic [ref=e87]:
+    - button "Menu" [ref=e88]:
+      - img [ref=e90]
+      - generic: Menu
+    - button "Inspect" [ref=e94]:
+      - img [ref=e96]
+      - generic: Inspect
+    - button "Audit" [ref=e98]:
+      - img [ref=e100]
+      - generic: Audit
+    - button "Settings" [ref=e103]:
+      - img [ref=e105]
+      - generic: Settings
+```

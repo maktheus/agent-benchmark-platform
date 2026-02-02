@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import RunExecutionsList from '../../islands/runs/RunExecutionsList';
+
+const { id } = Astro.params;
+---
+
+<Layout title={`Run Details #${id?.slice(0, 8)}`}>
+  <RunExecutionsList client:load runId={id!} />
+</Layout>

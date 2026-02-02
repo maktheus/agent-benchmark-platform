@@ -1,0 +1,62 @@
+---
+import { RootProvider } from '../context/RootProvider';
+import Navbar from '../components/Navbar';
+import '../styles/globals.css';
+
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Agent Benchmark Platform" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title} | Agent Bench</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+	</head>
+	<body class="bg-background text-foreground min-h-screen font-sans bg-mesh selection:bg-primary/20">
+		<RootProvider client:load>
+			<Navbar client:load />
+			<main class="max-w-7xl mx-auto px-6 pt-28 pb-12 animate-fade-in">
+				<slot />
+			</main>
+
+			<footer class="max-w-7xl mx-auto px-6 py-12 border-t border-border/40 text-sm text-muted-foreground text-center">
+				<p>&copy; 2026 Agent Benchmark Platform. Made with ✨</p>
+			</footer>
+		</RootProvider>
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--font-sans: 'Inter', system-ui, sans-serif;
+		--font-heading: 'Outfit', system-ui, sans-serif;
+	}
+	
+	h1, h2, h3, h4, h5, h6 {
+		font-family: var(--font-heading);
+	}
+
+	body {
+		font-family: var(--font-sans);
+		background-image: radial-gradient(circle at 50% -20%, hsl(var(--primary) / 0.1), transparent 70%);
+		background-attachment: fixed;
+	}
+
+	.pattern-bg {
+		background-color: hsl(var(--background));
+		background-image: 
+			radial-gradient(hsl(var(--foreground) / 0.05) 1px, transparent 1px);
+		background-size: 40px 40px;
+	}
+</style>

@@ -1,0 +1,115 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - img [ref=e9]
+          - generic [ref=e11]: AgentBench
+        - navigation [ref=e12]:
+          - link "Dashboard" [ref=e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=e14]
+            - text: Dashboard
+          - link "Models" [ref=e19] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e20]
+            - text: Models
+          - link "Agents" [ref=e24] [cursor=pointer]:
+            - /url: /agents
+            - img [ref=e25]
+            - text: Agents
+          - link "Runs" [ref=e28] [cursor=pointer]:
+            - /url: /runs
+            - img [ref=e29]
+            - text: Runs
+          - link "Leaderboard" [ref=e31] [cursor=pointer]:
+            - /url: /leaderboard
+            - img [ref=e32]
+            - text: Leaderboard
+          - link "Settings" [ref=e35] [cursor=pointer]:
+            - /url: /settings
+            - img [ref=e36]
+            - text: Settings
+        - generic [ref=e39]:
+          - button "en" [ref=e40]
+          - button [ref=e41]:
+            - img [ref=e42]
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - heading "Agent Benchmark Platform" [level=2] [ref=e54]
+            - paragraph [ref=e55]: Quick Stats
+          - button "Create Run" [ref=e56]:
+            - img [ref=e57]
+            - text: Create Run
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - img [ref=e63]
+              - generic [ref=e67]:
+                - img [ref=e68]
+                - text: 12%
+            - generic [ref=e71]:
+              - heading "Models" [level=3] [ref=e72]
+              - paragraph [ref=e73]: "0"
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - img [ref=e77]
+              - generic [ref=e80]:
+                - img [ref=e81]
+                - text: 5%
+            - generic [ref=e84]:
+              - heading "Agents" [level=3] [ref=e85]
+              - paragraph [ref=e86]: "0"
+          - generic [ref=e87]:
+            - img [ref=e90]
+            - generic [ref=e92]:
+              - heading "Runs" [level=3] [ref=e93]
+              - paragraph [ref=e94]: "0"
+          - generic [ref=e95]:
+            - generic [ref=e96]:
+              - img [ref=e98]
+              - generic [ref=e100]:
+                - img [ref=e101]
+                - text: 2%
+            - generic [ref=e104]:
+              - heading "Avg Pass Rate" [level=3] [ref=e105]
+              - paragraph [ref=e106]: 0%
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - heading "Recent Runs" [level=3] [ref=e110]
+              - link "View All" [ref=e111] [cursor=pointer]:
+                - /url: /runs
+                - text: View All
+                - img [ref=e112]
+            - generic [ref=e115]:
+              - img [ref=e116]
+              - paragraph [ref=e118]: No runs found. Start benchmarking!
+          - generic [ref=e119]:
+            - heading "Benchmark Progress" [level=3] [ref=e120]
+            - generic [ref=e121]:
+              - img [ref=e123]
+              - generic [ref=e125]:
+                - paragraph [ref=e126]: No active runs at the moment.
+                - paragraph [ref=e127]: Start a benchmark to see live metrics
+    - contentinfo [ref=e128]:
+      - paragraph [ref=e129]: © 2026 Agent Benchmark Platform. Made with ✨
+  - generic [ref=e132]:
+    - button "Menu" [ref=e133]:
+      - img [ref=e135]
+      - generic: Menu
+    - button "Inspect" [ref=e139]:
+      - img [ref=e141]
+      - generic: Inspect
+    - button "Audit" [ref=e143]:
+      - img [ref=e145]
+      - generic: Audit
+    - button "Settings" [ref=e148]:
+      - img [ref=e150]
+      - generic: Settings
+```

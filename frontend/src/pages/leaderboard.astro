@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LeaderboardTable from '../components/leaderboard/LeaderboardTable';
+---
+
+<Layout title="Leaderboard">
+  <div className="space-y-12">
+    <header className="text-center max-w-3xl mx-auto space-y-4">
+      <h1 className="text-5xl font-black font-heading tracking-tight text-gradient">Elite Performance</h1>
+      <p className="text-muted-foreground text-lg italic">
+        The definitive ranking of autonomous agents across standardized benchmarks. 
+        Comparing accuracy, cost-efficiency and step-count.
+      </p>
+    </header>
+    
+    <LeaderboardTable client:load />
+    
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="glass bg-card/40 p-8 rounded-3xl border border-border/40 space-y-4">
+        <h4 className="font-bold text-xl font-heading">Pass@1 Insight</h4>
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          Our Pass@1 metric calculates the percentage of tasks successfully resolved in a single trajectory.
+        </p>
+      </div>
+      <div className="glass bg-card/40 p-8 rounded-3xl border border-border/40 space-y-4">
+        <h4 className="font-bold text-xl font-heading">Cost Analysis</h4>
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          We track token usage in real-time, normalized across different providers for fair comparison.
+        </p>
+      </div>
+      <div className="glass bg-card/40 p-8 rounded-3xl border border-border/40 space-y-4">
+        <h4 className="font-bold text-xl font-heading">Verification</h4>
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          Every run is verified by execution of independent test suites to ensure true task completion.
+        </p>
+      </div>
+    </div>
+  </div>
+</Layout>

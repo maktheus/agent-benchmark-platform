@@ -1,0 +1,10 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import ExecutionTrace from '../../../islands/runs/ExecutionTrace';
+
+const { id, taskId } = Astro.params;
+---
+
+<Layout title={`Execution Trace | ${taskId}`}>
+  <ExecutionTrace client:load executionId={taskId!} />
+</Layout>
